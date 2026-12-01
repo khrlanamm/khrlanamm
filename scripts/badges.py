@@ -14,7 +14,7 @@ OUT = Path(__file__).resolve().parent.parent / "assets" / "badges"
 
 # name, label, icon, filled
 BADGES = [
-    ("portfolio", "anamcode.space", "lucide-globe", True),
+    ("portfolio", "khoirulanam.space", "lucide-globe", True),
     ("cv", "CV", "lucide-file-text", False),
     ("linkedin", "LinkedIn", "linkedin-in", False),
     ("email", "Email", "lucide-mail", False),

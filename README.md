@@ -1,4 +1,4 @@
-<a href="https://anamcode.space">
+<a href="https://khoirulanam.space">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <img alt="Khoirul Anam, Mobile Developer for Android and iOS. Software Developer at PT Petrokimia Gresik." src="assets/banner-light.svg" width="100%">
@@ -6,8 +6,8 @@
 </a>
 
 <p align="center">
-  <a href="https://anamcode.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/portfolio-dark.svg"><img alt="Portfolio: anamcode.space" src="assets/badges/portfolio-light.svg" height="34"></picture></a>
-  <a href="https://anamcode.space/Khoirul-Anam-CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/cv-dark.svg"><img alt="CV (PDF)" src="assets/badges/cv-light.svg" height="34"></picture></a>
+  <a href="https://khoirulanam.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/portfolio-dark.svg"><img alt="Portfolio: khoirulanam.space" src="assets/badges/portfolio-light.svg" height="34"></picture></a>
+  <a href="https://khoirulanam.space/Khoirul-Anam-CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/cv-dark.svg"><img alt="CV (PDF)" src="assets/badges/cv-light.svg" height="34"></picture></a>
   <a href="https://www.linkedin.com/in/khoirulanam1604"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linkedin-dark.svg"><img alt="LinkedIn" src="assets/badges/linkedin-light.svg" height="34"></picture></a>
   <a href="mailto:khoirulanam1604@mail.ugm.ac.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/email-dark.svg"><img alt="Email" src="assets/badges/email-light.svg" height="34"></picture></a>
   <a href="https://medium.com/@khoirulanam1604"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/medium-dark.svg"><img alt="Medium" src="assets/badges/medium-light.svg" height="34"></picture></a>

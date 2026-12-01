@@ -1,4 +1,4 @@
-"""Tech stack grid, grouped like the Skills section of anamcode.space.
+"""Tech stack grid, grouped like the Skills section of khoirulanam.space.
 
 Run: python scripts/stack.py  (needs fonttools and brotli)
 Output: assets/stack-dark.svg, assets/stack-light.svg

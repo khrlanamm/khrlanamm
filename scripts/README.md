@@ -1,6 +1,6 @@
 # Profile assets
 
-Generators for the SVGs in the profile README. Colors follow the theme tokens of [anamcode.space](https://anamcode.space).
+Generators for the SVGs in the profile README. Colors follow the theme tokens of [khoirulanam.space](https://khoirulanam.space).
 
 | Script | Output | When |
 |---|---|---|

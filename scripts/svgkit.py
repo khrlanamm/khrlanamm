@@ -1,6 +1,6 @@
 """Shared helpers for the profile SVGs: themes, fonts, icons, and text width.
 
-Colors follow the tokens of anamcode.space (src/app/globals.css). Fonts are
+Colors follow the tokens of khoirulanam.space (src/app/globals.css). Fonts are
 subset to the characters each SVG uses and embedded as woff2 data URIs, because
 GitHub shows these files as <img>, which cannot load external fonts.
 """
