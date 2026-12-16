@@ -9,7 +9,7 @@
   <a href="https://khoirulanam.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/portfolio-dark.svg"><img alt="Portfolio: khoirulanam.space" src="assets/badges/portfolio-light.svg" height="34"></picture></a>
   <a href="https://khoirulanam.space/Khoirul-Anam-CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/cv-dark.svg"><img alt="CV (PDF)" src="assets/badges/cv-light.svg" height="34"></picture></a>
   <a href="https://www.linkedin.com/in/khoirulanam1604"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linkedin-dark.svg"><img alt="LinkedIn" src="assets/badges/linkedin-light.svg" height="34"></picture></a>
-  <a href="mailto:khoirulanam1604@mail.ugm.ac.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/email-dark.svg"><img alt="Email" src="assets/badges/email-light.svg" height="34"></picture></a>
+  <a href="mailto:work@khoirulanam.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/email-dark.svg"><img alt="Email" src="assets/badges/email-light.svg" height="34"></picture></a>
   <a href="https://medium.com/@khoirulanam1604"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/medium-dark.svg"><img alt="Medium" src="assets/badges/medium-light.svg" height="34"></picture></a>
   <a href="https://play.google.com/store/apps/dev?id=5031546454633119163"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/googleplay-dark.svg"><img alt="Apps on Google Play" src="assets/badges/googleplay-light.svg" height="34"></picture></a>
 </p>
